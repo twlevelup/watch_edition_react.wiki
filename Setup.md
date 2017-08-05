@@ -10,4 +10,4 @@ Before you get started, you'll need to install some tools. See:
 
 Next, you'll need to setup the project, follow in the instructions over at:
 
-[[|setup:-project]]
+[[Project setup|setup:-project]]
