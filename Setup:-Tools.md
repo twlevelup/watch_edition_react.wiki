@@ -8,6 +8,8 @@ We've tried to automate as much of the setup as possible, but these are the "har
 
 ### [[Ubuntu/Debian|setup:-tools:-ubuntu]]
 
-### All others
+These instructions _should_ work for any Debian based distro, including Ubuntu, Mint, Debian, and others. We probably haven't tried it on any of them though, so YMMV
+
+### Others
 
 Get your trainers to help, we don't have instructions for this (yet).
