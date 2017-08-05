@@ -6,7 +6,7 @@ First time here? You'll find a list of pages over in the sidebar. If you can't f
 
 ### Dev setup
 
-You can find initial setup and installation guides, over at [[Getting started|Getting-started]]
+You can find initial setup and installation guides, over at [[Getting started|tutorials:-Getting-started]]
 
 ### The Watch App
 
