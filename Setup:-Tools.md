@@ -6,3 +6,8 @@ We've tried to automate as much of the setup as possible, but these are the "har
 
 ### [[Mac|setup:-tools:-mac]]
 
+### [[Ubuntu/Debian|setup:-tools:-ubuntu]]
+
+### All others
+
+Get your trainers to help, we don't have instructions for this (yet).
