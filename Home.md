@@ -1,4 +1,4 @@
-# Welcome to the LevelUp watch edition wiki!
+# Welcome to the LevelUp Watch Edition wiki!
 
 Here you'll find some useful resources and guides to help you through your LevelUp project.
 
