@@ -1,5 +1,4 @@
-
-* [[Home|home]]
+[[Home|home]]
   * [[Watch specs|watch-specs]]
   * [[Tech stack|tech-stack]]
   * [[Tutorials|watch-guides]]
