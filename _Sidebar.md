@@ -6,7 +6,7 @@
 - [[Building your app|watch]]
   - [[Testing|watch-testing]]
 - [[Tutorials|tutorials]]
-  - [[Getting started|tutorials-Getting started]]
+  - [[Getting started|tutorials-Getting-started]]
   - [[Making your first commit|tutorials-first-commit]]
   - [[Making your first page|tutorials-first-page]]
 - [[FAQ|faq]]
