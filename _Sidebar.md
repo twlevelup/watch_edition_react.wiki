@@ -1,6 +1,7 @@
 - [[Home|home]]
 - [[Setup|setup]]
-  - [[Installation of tools|setup:-installation-of-tools]]
+  - [[Installation of tools|setup:-tools]]
+  - [[Project|setup:-project]]
 - [[About|about]]
   - [[Watch specs|about:-watch-specs]]
   - [[Tech stack|about:-tech-stack]]
