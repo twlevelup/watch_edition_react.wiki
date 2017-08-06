@@ -1,17 +1,17 @@
-The Watch App framework is built on:
+#### The Watch App framework is built on:
 
 * [Javascript](https://javascript.com)
 * [ES2015](https://babeljs.io/learn-es2015/)
 * [ReactJS](https://facebook.github.io/react/)
 * [Webpack](https://webpack.js.org/)
 
-We use the following tools for testing:
+#### We use the following tools for testing:
 
 * [Jest](https://facebook.github.io/jest/)
 * [Enzyme](http://airbnb.io/enzyme/index.html)
 * [eslint](http://eslint.org/)
 
-For automation we use:
+#### For automation we use:
 
 * [Bash](https://www.gnu.org/software/bash/)
 * [Node](https://nodejs.org/en/)
