@@ -10,5 +10,5 @@
   - [[Testing|watch:-testing]]
 - [[Tutorials|tutorials]]
   - [[Making your first commit|tutorials:-first-commit]]
-  - [[Making your first page|tutorials:-first-page]]
+  - [[Making your first page|Tutorials:-Making-your-first-page]]
 - [[FAQ|faq]]
