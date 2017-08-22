@@ -100,3 +100,16 @@ const pages = [
 ]
 ...
 ```
+Now you should be able to access the page by simply going to http://localhost:8000/news in the browser
+
+
+#### Re-configure homepage buttons to navigate to the news screen
+Open the HomeScreen.jsx or any other page and change the button mappings to point to your page
+i.e. 
+```javascript
+export const HomeScreenButtons = {
+  LEFT: () => ButtonAction.goToPage('/new'), // this will make the left button navigate to the news page
+  RIGHT: () => ButtonAction.goToPage('/contacts'),
+  ...
+};
+`
