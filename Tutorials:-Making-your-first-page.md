@@ -113,3 +113,4 @@ export const HomeScreenButtons = {
   ...
 };
 `
+And remember to fix the failing test :p
