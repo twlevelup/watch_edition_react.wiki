@@ -7,7 +7,7 @@ src/app/pages/NewsScreen/NewsScreen.spec.jsx
 ```
 
 #### Run tests
-execute `npm run test:dev` => this will watch your tests and execute them as you change them
+execute `npm run test:dev` => this will watch your tests and execute them as you make changes
 
 
 #### NewsScreen.spec.jsx
@@ -86,4 +86,17 @@ export const NewsScreenButtons = {
 };
 
 export default WithButtonConfigs(NewsScreenComponent, NewsScreenButtons);
+```
+
+#### Add your page to the watch 
+open `src/index.js` and add the following lines
+```javascript 
+import NewsScreen from './app/pages/NewsScreen/NewsScreen';
+...
+
+const pages = [
+...
+{ path: '/news', Component: NewsScreen },
+]
+...
 ```
