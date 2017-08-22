@@ -1,6 +1,6 @@
 ## Create a new page using TDD
 
-#### Create the following files: 
+### Create the following files: 
  ```bash 
 src/app/pages/NewsScreen/NewsScreen.jsx
 src/app/pages/NewsScreen/NewsScreen.spec.jsx
@@ -10,7 +10,7 @@ src/app/pages/NewsScreen/NewsScreen.spec.jsx
 execute `npm run test:dev` => this will watch your tests and execute them as you make changes
 
 
-#### NewsScreen.spec.jsx
+### NewsScreen.spec.jsx
 ```javascript
 import React from 'react';
 import { shallow } from 'enzyme';
@@ -59,7 +59,7 @@ describe('<NewsScreenComponent />', () => {
 });
 ```
 
-#### NewsScreen.jsx 
+### NewsScreen.jsx 
 ```javascript
 import React from 'react';
 import WithButtonConfigs from '../../../framework/containers/WithButtonConfigs';
@@ -88,7 +88,7 @@ export const NewsScreenButtons = {
 export default WithButtonConfigs(NewsScreenComponent, NewsScreenButtons);
 ```
 
-#### Add your page to the watch 
+### Add your page to the watch 
 open `src/index.js` and add the following lines
 ```javascript 
 import NewsScreen from './app/pages/NewsScreen/NewsScreen';
@@ -103,7 +103,7 @@ const pages = [
 Now you should be able to access the page by simply going to http://localhost:8000/news in the browser
 
 
-#### Re-configure homepage buttons to navigate to the news screen
+### Re-configure homepage buttons to navigate to the news screen
 Open the HomeScreen.jsx or any other page and change the button mappings to point to your page
 i.e. 
 ```javascript
