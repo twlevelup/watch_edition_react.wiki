@@ -1,4 +1,4 @@
-## Create a new page using TDD
+# Create a new page using TDD
 
 ### Create the following files: 
  ```bash 
