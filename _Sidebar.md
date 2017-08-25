@@ -6,7 +6,7 @@
   - [[Watch specs|about:-watch-specs]]
   - [[Tech stack|about:-tech-stack]]
   - [[Further reading|about:-further-reading]]
-- [[Building your app|watch]]
+- [[Building your app|Building-your-app]]
   - [[Testing|watch:-testing]]
 - [[Tutorials|tutorials]]
   - [[Making your first commit|tutorials:-first-commit]]
