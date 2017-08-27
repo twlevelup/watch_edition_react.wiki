@@ -1,4 +1,4 @@
 ## Project setup
-run `./go install`
+For Mac; run `./go install`
 
-or `npm install -s`
+Windows; run `npm install -s`
