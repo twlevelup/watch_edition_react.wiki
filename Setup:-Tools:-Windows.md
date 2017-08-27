@@ -1,6 +1,8 @@
 #### Install NodeJS for Windows
 Download from: https://nodejs.org/en/download/
 
+#### Install Git for Windows
+Download from: https://git-scm.com/downloads/
 Run the installer and follow the prompts, when presented with the following options, choose:
   
 | Option                                                     | Selection                                      |
