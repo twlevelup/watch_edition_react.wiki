@@ -1,5 +1,4 @@
-## Setup and build the app locally
-run `./go start`
+## Project setup
+run `./go install`
 
-or `npm install -s` and then `npm start`
-and open http://localhost:8000/ in the browser
+or `npm install -s`
