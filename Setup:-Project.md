@@ -1,4 +1,4 @@
-## Building the app locally
+## Setup and build the app locally
 run `./go start`
 
 or `npm install -s` and then `npm start`
