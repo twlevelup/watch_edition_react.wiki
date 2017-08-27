@@ -6,8 +6,8 @@ First time here? You'll find a list of pages over in the sidebar. If you can't f
 
 ### Dev setup
 
-You can find initial setup and installation guides, over at [[Getting started|Setup]]
+You can find initial setup and installation guides, over at [[Setup|Setup]]
 
 ### The Watch App
 
-You can find some guides for working with the watch, app over at [[The Watch|The-watch]]
+You can find some guides for working with the watch, app over at [[Tutorials|Tutorials]]
