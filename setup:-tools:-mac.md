@@ -1,11 +1,8 @@
-#### Install NodeJS for Mac
-Download from: https://nodejs.org/en/download/
-
-#### Install Git for Mac
+#### Install Git
 
 Download from: https://git-scm.com/downloads/
 
-#### Install Docker for Windows
+#### Install Docker for Mac
 
 Download from: https://www.docker.com/docker-mac
 
@@ -18,8 +15,6 @@ Run the installer.
 #### Restart your computer
 
 Docker won't work unless you do.
-
-When your computer restarts, Docker will ask you to restart again. ¯\\\_(ツ)\_/¯
 
 #### Continue to Setup project
 
