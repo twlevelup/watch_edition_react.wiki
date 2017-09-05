@@ -7,7 +7,7 @@ src/app/pages/NewsScreen/NewsScreen.spec.jsx
 ```
 
 #### Run tests
-execute `npm run test:dev` => this will watch your tests and execute them as you make changes
+execute `npm run test:dev` or `./go test:dev` => this will watch your tests and execute them as you make changes
 
 
 ### NewsScreen.spec.jsx
