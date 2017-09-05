@@ -4,5 +4,5 @@
 * [[Tech stack|tech-stack]]
 * [[Tutorials|watch-guides]]
   * [[Getting started|tutorial-setup]]
-  * [[Making your first commit|tutorial-first-commit]]
+  * [[[Making your first commit](https://github.com/twlevelup/watch_edition_react/wiki/tutorials%3A-first-commit)|tutorial-first-commit]]
   * [[Making your first page|watch-guide-first-page]]
