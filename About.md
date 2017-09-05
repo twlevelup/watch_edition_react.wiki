@@ -3,6 +3,6 @@
 * [[Watch specs|watch-specs]]
 * [[Tech stack|tech-stack]]
 * [[Tutorials|watch-guides]]
-  * [[Getting started|tutorial-setup]]
+  * [Getting started] (https://github.com/twlevelup/watch_edition_react/wiki/Tutorials)
   * [Making your first commit](https://github.com/twlevelup/watch_edition_react/wiki/tutorials%3A-first-commit)
   * [[Making your first page|watch-guide-first-page]]
