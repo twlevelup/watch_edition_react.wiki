@@ -1,4 +1,4 @@
-Everyone on the team should complete this exercise as soon as they have access to the team repo.
+Everyone on the team should complete this exercise as soon as they have access to the team repo. It should only take a few minutes.
 
 ## Instructions
 1. Git pull to get the latest code ```git pull --rebase```ask a trainer if you're not sure what ```--rebase does```
