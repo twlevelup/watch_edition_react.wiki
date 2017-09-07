@@ -4,7 +4,7 @@ Everyone on the team should complete this exercise as soon as they have access t
 1. Git pull to get the latest code ```git pull --rebase```ask a trainer if you're not sure what ```--rebase does```
 2. Add a new test to teamPage.test.js that checks for your name in the team page
 3. Run  
-```./go pre-commit``` (OS X)  
+```./go pre-commit``` (OS X/Linux)  
 ```npm run precommit``` (Windows)   
 4. This will run the pre-commit checks - something should fail
 5. Fix the failing test by adding your name to the team page in TeamScreen.jsx
