@@ -1,7 +1,7 @@
 ## Running tests
 #### Simply run
 
-`./go test` or `npm test` in the root directory
+`./go test` (Mac/Linux) or `npm test` (Windows) in the root directory
 
 #### To run test in development mode ___(automatically retest code changes)___ run
 
