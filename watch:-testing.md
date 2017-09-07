@@ -1,14 +1,14 @@
 ## Running tests
 #### Simply run
 
-`./go test` (Mac/Linux) or `npm test` (Windows) in the root directory
+`npm test` (Windows) or `./go test` (Mac/Linux) in the root directory
 
 #### To run test in development mode ___(automatically retest code changes)___ run
 
-`npm run test:dev`
+`npm run test:dev` or `./go test:dev`
 
-### To see the code coverage details
-`npm run test:coverage`
+### To see the code coverage details and code styling errors
+`npm run precommit` or `./go precommit`
 
 
 ## Useful articles
