@@ -15,7 +15,6 @@
 
 * [Bash](https://www.gnu.org/software/bash/)
 * [Node](https://nodejs.org/en/)
-* [yarn](https://yarnpkg.com/)
 * [Docker](https://www.docker.com/)
 
 
