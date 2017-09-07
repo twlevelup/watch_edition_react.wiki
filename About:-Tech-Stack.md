@@ -9,6 +9,7 @@
 
 * [Jest](https://facebook.github.io/jest/)
 * [Enzyme](http://airbnb.io/enzyme/index.html)
+* [enzyme-matchers](https://github.com/blainekasten/enzyme-matchers)
 * [eslint](http://eslint.org/)
 
 #### For automation we use:
