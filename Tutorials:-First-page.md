@@ -102,4 +102,4 @@ const pages = [
 ```
 Now you should be able to access the page by simply going to http://localhost:8000/news in the browser
 
-Remember to always follow the TDD cycle, write a failing test -> pass failing test -> refactor code
+### Remember to always follow the TDD cycle, write a failing test -> pass failing test -> refactor code
