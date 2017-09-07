@@ -1,9 +1,9 @@
 The Proto Watch is designed to be a simple low cost device.
 
 - **Audio**: speaker
-- **Input**: 5 mechanical buttons
+- **Input**: 5 mechanical buttons (top, bottom, left, right and the watch screen)
 - **Screen**: 240-by-240-pixel resolution. 1.54” (diagonal) colour TFT display
-- **Capacity**: 256MB Enough for a large amount of text, no video or images (beyond UI elements i.e. no photo, video or music library)
+- **Capacity**: 256MB Enough for a large amount of text, no video (beyond UI elements i.e. no photo, video or music library)
 - **GPS**: Yes
 - **Expansion**: None
 - **Networking**: GPRS or less*
