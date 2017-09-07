@@ -112,5 +112,5 @@ export const HomeScreenButtons = {
   RIGHT: () => ButtonAction.goToPage('/contacts'),
   ...
 };
-`
+``
 And remember to fix the failing test :p
