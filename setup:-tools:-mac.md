@@ -15,6 +15,15 @@ Run the installer.
 Install the EditorConfig package:
 file -> settings -> install -> search for 'EditorConfig' -> install
 
+#### Or SublimeText
+
+Download: https://www.sublimetext.com/
+
+Run the installer.
+
+Install the EditorConfig package:
+tools -> command palette -> type 'Package Control: Install Package' -> search for 'EditorConfig' -> install
+
 #### Restart your computer
 
 Docker won't work unless you do.
