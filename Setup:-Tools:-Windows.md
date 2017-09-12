@@ -27,7 +27,6 @@ Download from: https://atom.io
 Run the installer.
 
 Install the EditorConfig package:
-
 file -> settings -> install -> search for 'EditorConfig' -> install
 
 #### Restart your computer
